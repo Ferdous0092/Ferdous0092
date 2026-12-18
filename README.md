@@ -7,7 +7,6 @@ I like taking a design all the way down to the hardware: from VHDL on an FPGA, t
 - 🎓 B.Eng. Electronic Engineering, HSHL (09/2024 – expected 02/2028)
 - 🔬 Currently: BIST vs. ABFT fault tolerance for neural-network accelerators (Advanced Hardware Engineering, WS 2026)
 - 🚗 Building: **sentinel-x**, real-time camera–LiDAR–radar fusion and multi-object tracking
-- 📚 Sharpening: low-level C, one module at a time ([c-practice](https://github.com/Ferdous0092/c-practice))
 - 📍 Paderborn, Germany · open to relocation
 - 💼 Open to **internships and working-student roles** in embedded, FPGA/digital design, or automotive software
 
